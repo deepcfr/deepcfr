@@ -1,13 +1,13 @@
-<h1 align="center">hi, i'm Deep.</h1>
+<h3 align="center">hi, i'm Deep.</h3>
 
-## about
+**about**
 
 software engineer from india, deep into backend engineering, cloud infrastructure, and distributed systems.
 i like clean code, minimal UIs, and learning how systems work under the hood by building them from first principles.
 
 currently building [kodo](https://github.com/deepcfr/kodo) and exploring `go`, `kubernetes`, and `system internals`.
 
-## stack
+**stack**
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -15,10 +15,8 @@ currently building [kodo](https://github.com/deepcfr/kodo) and exploring `go`, `
   </a>
 </p>
 
-## reach out
+**reach out**
 
 book a [quick coffee chat](https://cal.com/deepcfr/30min).
-
----
 
 > "but, who's proud of having me? c:"
