@@ -10,8 +10,8 @@ currently building [kodo](https://github.com/deepcfr/kodo) and exploring `go`, `
 ## stack
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=go,ts,js,nodejs,express,react,nextjs,tailwindcss,postgres,redis,docker,kubernetes,terraform,aws,nginx,prometheus,grafana,kafka&theme=dark&perline=9" />
+  <a href="https://ren0va.amaanworks.me">
+    <img src="https://ren0va.amaanworks.me/icons?i=go,ts,js,nodejs,hono,react,nextjs,postgres,redis,docker,kubernetes,terraform,aws,nginx,prometheus,grafana,kafka&theme=dark&perline=9" />
   </a>
 </p>
 
