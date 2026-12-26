@@ -8,5 +8,3 @@ currently building [kodo](https://github.com/deepcfr/kodo) and exploring `go`, `
 </p>
 
 book a [quick coffee chat](https://cal.com/deepcfr/30min).
-
-> "but, who's proud of having me? c:"
